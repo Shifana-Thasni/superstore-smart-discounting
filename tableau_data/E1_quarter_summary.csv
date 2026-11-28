@@ -1,0 +1,5 @@
+quarter_name,total_orders,total_quantity,total_sales,total_profit,avg_discount_pct,profit_margin_pct,orders_vs_avg_quarter_pct,discount_vs_avg_quarter_pts
+Q1,694,5106.0,359682.0,48024.0,15.17,13.35,-44.6,-0.44
+Q2,1076,7916.0,445228.0,55297.0,16.38,12.42,-14.1,0.77
+Q3,1367,10551.0,613932.0,72467.0,15.26,11.8,9.2,-0.35
+Q4,1872,14298.0,878078.0,110622.0,15.63,12.6,49.5,0.02

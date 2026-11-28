@@ -1,0 +1,5 @@
+Region,avg_discount_pct,margin_no_discount,margin_up_to_20,margin_above_20,margin_drop_when_discounted,pct_lines_above_20,total_profit,order_lines,responds_best_rank
+East,14.53,30.84,14.77,-28.9,16.07,16.2,91535.0,2847,1
+Central,24.04,31.31,12.39,-40.57,18.92,27.7,39706.0,2323,2
+West,10.93,26.65,11.37,-93.94,15.28,3.7,108418.0,3203,3
+South,14.73,29.16,8.24,-35.18,20.93,10.6,46749.0,1620,4
